@@ -2002,6 +2002,60 @@ export const TOKEN_LIST: Record<string, CoinMetadataWithExternal> = {
       verified: false,
       tags: ['Strict', 'Meme'],
     },
+  '0x61b581ec61dcef944bf2c646f1a1d719c683777d881507abe29ad886c09e923c::suipump::SUIPUMP':
+    {
+      decimals: 6,
+      description: 'JrEast mascot living on sui, join the train!',
+      iconUrl: 'https://i.imgur.com/sB5IZ9e.png',
+      name: 'Suica The Rabbit',
+      symbol: 'SUICA',
+      verified: false,
+      tags: ['Strict', 'Meme'],
+    },
+  '0x4849f32fb390e550091473188a4d09e79203bbd5f8d5b5982accf8a3d238868c::suipump::SUIPUMP':
+    {
+      decimals: 6,
+      description:
+        'Your Token. Your Identity. Your Subdomain. Nexom provides the infrastructure for Web3 projects to establish a professional presence through custom subdomains and dedicated token pages on Sui Mainnet.',
+      iconUrl:
+        'https://cdn.suipump.org/icons/d000a5dd2a62e58f112aab22187500b7.png',
+      name: 'Nexom',
+      symbol: 'NX',
+      verified: false,
+      tags: ['Strict', 'Meme'],
+    },
+  '0xe5daee556ce679f811eb4638f49b773b796da2a8418400b88d4f8cc143439678::suipump::SUIPUMP':
+    {
+      decimals: 6,
+      description:
+        'Side effects may include massive gains, euphoria & fomo. The battle against big pharma begins.',
+      iconUrl: 'https://i.imgur.com/v2hiPBo.gif',
+      name: 'Pharmasui',
+      symbol: 'PHARMA',
+      verified: false,
+      tags: ['Strict', 'Meme'],
+    },
+  '0x607e781fbd6859beea9da574f86b2b52d364442434fcc75c51743c67e1201c4c::suipump::SUIPUMP':
+    {
+      decimals: 6,
+      description: 'The Kostas Frog Of Sui',
+      iconUrl: 'https://i.imgur.com/Nczzed4.png',
+      name: 'SuiFrog',
+      symbol: 'SUIFROG',
+      verified: false,
+      tags: ['Strict', 'Meme'],
+    },
+  '0x228c580891953873670a13c4dc2e4eb84cae59925a3c774b978af134212092b5::template::TEMPLATE':
+    {
+      decimals: 6,
+      description:
+        'Epoch is the trustless vesting layer on Sui. Lock any token in an immutable, non-custodial vault with a custom unlock schedule — cliff, linear or hybrid. Once created, no one (not even us) can cancel, redirect or edit it. Beyond vesting: .epoch names + fully on-chain Walrus sites. $EPT powers the Epoch ecosystem. Build on-chain trust → epochsui.com',
+      iconUrl: 'https://i.imgur.com/SvhMDmv.png',
+      name: 'Epoch',
+      symbol: 'EPT',
+      verified: false,
+      tags: ['Strict', 'Meme'],
+    },
 };
 
 export const TOKEN_LIST_KEYS = Object.keys(TOKEN_LIST);
